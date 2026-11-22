@@ -69,6 +69,44 @@ p {
   font-weight: 700;
 }
 
+.lesson-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.lesson-filter .p-select {
+  width: min(100%, 14rem);
+  --p-select-background: var(--cp-surface);
+  --p-select-color: var(--cp-text);
+  --p-select-border-color: var(--cp-border);
+  --p-select-hover-border-color: var(--cp-accent);
+  --p-select-focus-border-color: var(--cp-accent);
+  --p-select-dropdown-color: var(--cp-accent);
+}
+
+.lesson-level-panel {
+  --p-select-overlay-background: var(--cp-surface);
+  --p-select-overlay-color: var(--cp-text);
+  --p-select-overlay-border-color: var(--cp-border);
+  --p-select-option-color: var(--cp-text);
+  --p-select-option-focus-background: var(--cp-surface-soft);
+  --p-select-option-focus-color: var(--cp-text);
+  --p-select-option-selected-background: var(--cp-accent-soft);
+  --p-select-option-selected-color: var(--cp-accent);
+  --p-select-option-selected-focus-background: var(--cp-highlight);
+  --p-select-option-selected-focus-color: var(--cp-accent);
+}
+
+.lesson-level {
+  color: var(--cp-text-soft);
+  font-size: 0.875rem;
+  text-transform: capitalize;
+}
+
 .lesson-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));

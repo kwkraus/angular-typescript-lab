@@ -11,11 +11,15 @@
     "test": "ng test --watch=false"
   },
   "dependencies": {
+    "@angular/cdk": "22.2.5",
     "@angular/common": "22.2.5",
     "@angular/compiler": "22.2.5",
     "@angular/core": "22.2.5",
+    "@angular/forms": "22.2.5",
     "@angular/platform-browser": "22.2.5",
     "@angular/router": "22.2.5",
+    "@primeuix/themes": "3.1.1",
+    "primeng": "22.1.5",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },

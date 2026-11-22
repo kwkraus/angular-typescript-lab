@@ -2,6 +2,8 @@
 
 A small learning app you can read end to end before tackling a larger Angular codebase. Open a lesson, try its exercise, and mark it complete from the list or detail page. The header updates in both places. Progress lives in memory and resets on refresh; there is no backend.
 
+Use the PrimeNG Difficulty dropdown above the cards to choose Beginner, Intermediate, Advanced, or All levels (the default). Filtering includes both to-do and completed lessons and does not change the overall completion count. The seven-lesson catalog includes one new practice lesson for each difficulty. The filter resets when you leave the list or refresh.
+
 ## Run locally
 
 This lab pins Angular and Angular CLI to **22.2.5** for compatibility with the npm mirror. The [official compatibility table](https://angular.dev/reference/versions) lists Node.js `^22.22.3 || ^24.15.0 || ^26.0.0` and TypeScript `>=6.0.0 <6.1.0`. Use Node 24.15.0 or a newer 24.x release if you want to use that LTS line. npm installs the local Angular CLI and TypeScript, so no global Angular CLI is needed.
@@ -13,7 +15,7 @@ npm ci
 npm start
 ```
 
-Open [localhost:4200](http://localhost:4200). Run `npm test` for routing and progress tests, or `npm run build` for a production build and template type checking.
+Open [localhost:4200](http://localhost:4200). Run `npm test` for routing, difficulty filtering, and progress tests, or `npm run build` for a production build and template type checking.
 
 If `npm ci` returns a `404` from an npm mirror, check whether it has the exact versions in `package-lock.json`. Browserslist is pulled in by Angular's build tooling to decide which browsers the output should support; it isn't a direct dependency of the app.
 
@@ -40,6 +42,6 @@ In [`lesson-list.html`](src/app/lessons/lesson-list.html), temporarily replace t
 
 ## Extend it next
 
-- Add a fifth entry to the lesson catalog and trace how it appears in the list and gets its own URL without a new route. Update the test expectations for the new total.
+- Add an entry with a `level` to the lesson catalog and trace how it appears in the filtered list and gets its own URL without a new route. Update the test expectations for the new total.
 - When ready for a Node.js API, start with `GET /api/lessons`. Register `provideHttpClient()` in `app.config.ts`, use an Angular service to fetch the catalog, and show separate loading, error, and empty states. Validate incoming JSON: `HttpClient.get<Lesson[]>()` does not validate the response at runtime.
 - Give the API base URL a typed injection token. Compare an Angular CLI build configuration with runtime configuration loaded at startup, and try a local dev-server proxy for `/api`. Browser configuration is public; keep secrets on the server.

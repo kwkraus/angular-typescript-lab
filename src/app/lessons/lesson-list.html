@@ -4,8 +4,22 @@
   <p>Open a lesson, follow the code, and try the exercise. Your progress stays in this tab until you refresh.</p>
 </section>
 
+<div class="lesson-filter">
+  <label id="lesson-level-label" for="lesson-level">Difficulty</label>
+  <p-select
+    inputId="lesson-level"
+    ariaLabelledBy="lesson-level-label"
+    [options]="levelOptions"
+    optionLabel="label"
+    optionValue="value"
+    [ngModel]="selectedLevel()"
+    (ngModelChange)="selectedLevel.set($event)"
+    panelStyleClass="lesson-level-panel"
+  />
+</div>
+
 <ul class="lesson-grid" aria-label="Lessons">
-  @for (lesson of store.lessons; track lesson.id) {
+  @for (lesson of visibleLessons(); track lesson.id) {
     <li>
       <!-- Square brackets pass values down; parentheses listen for events up. -->
       <lab-lesson-card

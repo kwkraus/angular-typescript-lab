@@ -4,6 +4,7 @@
 @if (lesson(); as current) {
   <article class="card detail">
     <p class="eyebrow">{{ store.isComplete(current.id) ? 'Complete' : 'To do' }}</p>
+    <p class="lesson-level">{{ current.level }}</p>
     <h1>{{ current.title }}</h1>
     <p>{{ current.summary }}</p>
     <h2>Read the code</h2>
