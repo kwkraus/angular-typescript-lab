@@ -1,0 +1,133 @@
+:is(lab-lesson-list, lab-lesson-card, lab-lesson-detail) {
+  display: block;
+  color: var(--cp-text, #242424);
+  font: 1rem/1.6 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  &,
+  * {
+    box-sizing: border-box;
+  }
+
+  .intro {
+    max-width: 46rem;
+    margin-bottom: 2rem;
+  }
+
+  h1,
+  h2 {
+    line-height: 1.15;
+    margin-block: 0.5rem;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  p {
+    margin-block: 0.5rem 1rem;
+  }
+
+  .eyebrow {
+    color: var(--cp-accent, #b11f4b);
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  .lesson-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .lesson-filter .p-select {
+    width: min(100%, 14rem);
+    --p-select-background: var(--cp-surface, #ffffff);
+    --p-select-color: var(--cp-text, #242424);
+    --p-select-border-color: var(--cp-border, #dedede);
+    --p-select-hover-border-color: var(--cp-accent, #b11f4b);
+    --p-select-focus-border-color: var(--cp-accent, #b11f4b);
+    --p-select-dropdown-color: var(--cp-accent, #b11f4b);
+  }
+
+  .lesson-level {
+    color: var(--cp-text-soft, #6f6f6f);
+    font-size: 0.875rem;
+    text-transform: capitalize;
+  }
+
+  .lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .card {
+    background: var(--cp-surface, #ffffff);
+    border: 1px solid var(--cp-border, #dedede);
+    border-radius: 1rem;
+    padding: 1.25rem;
+    height: 100%;
+  }
+
+  .detail {
+    max-width: 46rem;
+    margin-top: 1rem;
+  }
+
+  a {
+    color: var(--cp-accent, #b11f4b);
+  }
+
+  button {
+    font: inherit;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--cp-accent, #b11f4b);
+    border-radius: 0.625rem;
+    background: var(--cp-surface, #ffffff);
+    color: var(--cp-accent, #b11f4b);
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: var(--cp-accent-soft, rgba(177, 31, 75, 0.08));
+  }
+
+  button[aria-pressed="true"] {
+    background: var(--cp-accent, #b11f4b);
+    color: var(--cp-accent-fg, #ffffff);
+  }
+
+  :is(a, button):focus-visible {
+    outline: 2px solid var(--cp-accent, #b11f4b);
+    outline-offset: 3px;
+  }
+
+  code {
+    font-family: Consolas, "Courier New", Courier, monospace;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* PrimeNG can render the overlay outside the lesson component. */
+.lesson-level-panel {
+  --p-select-overlay-background: var(--cp-surface, #ffffff);
+  --p-select-overlay-color: var(--cp-text, #242424);
+  --p-select-overlay-border-color: var(--cp-border, #dedede);
+  --p-select-option-color: var(--cp-text, #242424);
+  --p-select-option-focus-background: var(--cp-surface-soft, #f5f5f5);
+  --p-select-option-focus-color: var(--cp-text, #242424);
+  --p-select-option-selected-background: var(--cp-accent-soft, rgba(177, 31, 75, 0.08));
+  --p-select-option-selected-color: var(--cp-accent, #b11f4b);
+  --p-select-option-selected-focus-background: var(--cp-highlight, rgba(177, 31, 75, 0.12));
+  --p-select-option-selected-focus-color: var(--cp-accent, #b11f4b);
+}

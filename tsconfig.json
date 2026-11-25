@@ -2,6 +2,11 @@
   "compilerOptions": {
     "strict": true,
     "noImplicitOverride": true,
+    "paths": {
+      "lessons": [
+        "./dist/lessons"
+      ]
+    },
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "isolatedModules": true,
@@ -13,5 +18,13 @@
   "angularCompilerOptions": {
     "strictTemplates": true,
     "strictInjectionParameters": true
-  }
+  },
+  "references": [
+    {
+      "path": "./projects/lessons/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/lessons/tsconfig.spec.json"
+    }
+  ]
 }

@@ -19,9 +19,17 @@ export class LessonList {
     { label: 'Beginner', value: 'beginner' },
     { label: 'Intermediate', value: 'intermediate' },
     { label: 'Advanced', value: 'advanced' },
+    { label: 'Crazy Hard', value: 'crazy-hard' }
   ];
   protected readonly visibleLessons = computed(() => {
     const level = this.selectedLevel();
     return this.store.lessons.filter((lesson) => level === 'all' || lesson.level === level);
   });
+  protected readonly sig1 = signal(1);
+
+  signalevent(x: number): void{
+    this.sig1.set(x);
+  }
+
+
 }
