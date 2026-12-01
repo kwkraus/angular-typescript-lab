@@ -1,0 +1,30 @@
+schema_version: "1.0"
+
+extension:
+  id: "aidlc"
+  name: "AIDLC specification guidance"
+  version: "0.1.0"
+  description: "Scoped specification authoring and checks for the AIDLC Inception workflow"
+
+requires:
+  speckit_version: ">=1.3.1"
+
+provides:
+  commands:
+    - name: "speckit.aidlc.context"
+      file: "commands/context.md"
+      description: "Describe existing behavior and constraints without designing a solution"
+    - name: "speckit.aidlc.requirements"
+      file: "commands/requirements.md"
+      description: "Author specification requirements without writing stories or technical plans"
+    - name: "speckit.aidlc.story-brief"
+      file: "commands/story-brief.md"
+      description: "Assess and propose an approach for user stories"
+    - name: "speckit.aidlc.stories"
+      file: "commands/stories.md"
+      description: "Write user scenarios and acceptance criteria"
+    - name: "speckit.aidlc.route-brief"
+      file: "commands/route-brief.md"
+      description: "Propose a process-only continuation after Inception"
+
+tags: ["aidlc", "inception", "requirements"]

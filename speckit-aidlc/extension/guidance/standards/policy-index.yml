@@ -1,0 +1,705 @@
+{
+  "policies": [
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "angular-coding-standards",
+      "opt_in": "tfo-standards/02-technical-architecture/angular-frontend/angular-coding-standards.opt-in.md",
+      "opt_in_sha256": "1e1def960043da91d8ced5882f33e7bed2dad23b417e0bef50bebed3f5ab5827",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/angular-frontend/angular-coding-standards.md",
+      "rule_sha256": "77773c850769c18742cbbadb5b6864c2e4a6f45b904494c8a4c68232f87f69a9",
+      "triggers": [
+        "Angular application coding standards"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "angular-frontend-stack",
+      "opt_in": "tfo-standards/02-technical-architecture/angular-frontend/angular-frontend-stack.opt-in.md",
+      "opt_in_sha256": "078b3b5a28a4a1f67d887c4b48b52e5b480f8dd08916685082ad992282d50978",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/angular-frontend/angular-frontend-stack.md",
+      "rule_sha256": "e3c07f573893ec3a2a0120aaba39f78dd6ca19de86df33a9b16c9e80029c7677",
+      "triggers": [
+        "Angular confirmed as the frontend framework"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "api-contracts",
+      "opt_in": "tfo-standards/01-application-architecture/api/api-contracts.opt-in.md",
+      "opt_in_sha256": "a80fb7564d4e3e8e4559b124da33a066811e758bd067a08414018f1da7f1bb54",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/api/api-contracts.md",
+      "rule_sha256": "d8feb763c3f896cadf80e5b6d5338759fd47b40735dc20ed8754ca054d85a6d5",
+      "triggers": [
+        "API versioning, public contracts, or compatibility"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "api-design-standards",
+      "opt_in": "tfo-standards/01-application-architecture/api/api-design-standards.opt-in.md",
+      "opt_in_sha256": "2880d85bc361b4ebe1815557831d65d65fa0b3852755e95e9bce85da0725d125",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/api/api-design-standards.md",
+      "rule_sha256": "12804cec64a50b12044034d1d2d748e2de9219499b103212c335d43bd5b31564",
+      "triggers": [
+        "API design or service interfaces"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "api-performance-common",
+      "opt_in": "tfo-standards/04-development-architecture/performance/api-performance-common.opt-in.md",
+      "opt_in_sha256": "0e0c4ac0b69648159e94cc246a4ea54d52789b35c6166fb09206663d27be7075",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/04-development-architecture/performance/api-performance-common.md",
+      "rule_sha256": "ea7e729c619d19d79e75e57ba5a8d128f0407568ed97bd1de450ed4e52be886d",
+      "triggers": [
+        "API latency, throughput, rate limits, or scalability"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "api-performance-python",
+      "opt_in": "tfo-standards/04-development-architecture/performance/api-performance-python.opt-in.md",
+      "opt_in_sha256": "4138b29ff238bd32da75e452e3c90320cba08226362874655b6dcc4800e6e3d1",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/04-development-architecture/performance/api-performance-python.md",
+      "rule_sha256": "774b5da091050b4dfec5d4ef9271e0a3a3cda5779a13b19c5af28f4f860d266e",
+      "triggers": [
+        "Python backend APIs using FastAPI or related tooling"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "approved-tech-stack",
+      "opt_in": null,
+      "opt_in_sha256": null,
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/stack/approved-tech-stack.md",
+      "rule_sha256": "ccdc0e0ff2e78e174693844d8a2ddbd705ebab1f3679c199e9562b0f4799e135",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "architectural-best-practices",
+      "opt_in": "tfo-standards/04-development-architecture/architecture/architectural-best-practices.opt-in.md",
+      "opt_in_sha256": "5387e69497a0263ed20eb69ab04b20225b4655cd9cb562de3f3efc99cd50cc3c",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/04-development-architecture/architecture/architectural-best-practices.md",
+      "rule_sha256": "bcb42402814d1423122a1db9fb152aa624c8b3ab34949502154bbe33154667fb",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "cicd-governance",
+      "opt_in": "tfo-standards/03-infrastructure-architecture/cicd/cicd-governance.opt-in.md",
+      "opt_in_sha256": "9dd956c72e58ae47966120b35246bd50f3ea7ee1c1af451bcf60c92625080ff5",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/03-infrastructure-architecture/cicd/cicd-governance.md",
+      "rule_sha256": "5c50a815980bbc6c335a980c4332c328d23cca37399e449948f3a8f70ad4097e",
+      "triggers": [
+        "source control, build, deployment, or CI/CD governance"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "config-secrets",
+      "opt_in": "tfo-standards/03-infrastructure-architecture/config/config-secrets.opt-in.md",
+      "opt_in_sha256": "170b932d2a5dc994cae5ab7c0429808b902a14929b8eeb0ac6ec26f2612d4f5c",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/03-infrastructure-architecture/config/config-secrets.md",
+      "rule_sha256": "6aa0cee25bdda43bd7ed52f3b83185b7074c6dd5e6191fa0f6fa6a013508b1f4",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [
+        "memory-management"
+      ],
+      "id": "context-management",
+      "opt_in": "tfo-standards/01-application-architecture/context/context-management.opt-in.md",
+      "opt_in_sha256": "d0d8a6c508b15b6c7a6819534291452f2cdf7a131697d16ec2bdb0f5e21424b6",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/context/context-management.md",
+      "rule_sha256": "a6734e0f0c770e2afa91e76b16fb80cef90521bace5f28dde27a832a7adb5860",
+      "triggers": [
+        "conversational agents, context assembly, or multiple channels"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "database-standards",
+      "opt_in": "tfo-standards/02-technical-architecture/database/database-standards.opt-in.md",
+      "opt_in_sha256": "8ec691ea823b16c31d1f214224889fae37434e6ed1e5404144c59738c2689bbd",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/database/database-standards.md",
+      "rule_sha256": "141fb5177fd1c0357820927da0148fe2d7654d8117b34891e2f3f6651602dc3a",
+      "triggers": [
+        "persistent application data or database design"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "domain-knowledge-baseline",
+      "opt_in": "application-context/domain-knowledge-baseline.opt-in.md",
+      "opt_in_sha256": "f7b5275cb49e7e3bf4b69336b9b3737a19223c339384514b4af693194e4f3a81",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "application-context/domain-knowledge-baseline.md",
+      "rule_sha256": "6cf1924169718b02ac0cb7023a08d0b9462cd6df9cde9b8c34814a38fb596e1b",
+      "triggers": [
+        "project-specific business rules or domain collateral"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "dotnet-backend-stack",
+      "opt_in": "tfo-standards/02-technical-architecture/dotnet-backend/dotnet-backend-stack.opt-in.md",
+      "opt_in_sha256": "60a5816c608c0087dadd839b10ba4ad1e2f9902adede262c56e7531befee6a36",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/dotnet-backend/dotnet-backend-stack.md",
+      "rule_sha256": "1509d218d6d0bc8aaf001e5fd6f4d52314a2dce1f646121a63ce0d2b6ba8d374",
+      "triggers": [
+        ".NET or C# confirmed as the backend stack"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "enterprise-agentic-framework",
+      "opt_in": "tfo-standards/01-application-architecture/agentic/enterprise-agentic-framework.opt-in.md",
+      "opt_in_sha256": "3c27990d5eb8eeb2ccfe17d2622052f168c49dcc0156200451bd0498a76b3f18",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/agentic/enterprise-agentic-framework.md",
+      "rule_sha256": "ebdd9940dbb45959d861c68c1e6d791da992eb415aedf1c31a0c996c5b8732d0",
+      "triggers": [
+        "agentic backend, multi-agent orchestration, or enterprise agent workflows"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "error-handling",
+      "opt_in": "tfo-standards/04-development-architecture/resilience/error-handling.opt-in.md",
+      "opt_in_sha256": "f183f14e1e49adca4b58917066a331c14c71a806b6c45717fb5982dc6c198341",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/04-development-architecture/resilience/error-handling.md",
+      "rule_sha256": "22ea41c670eb2e0fabeef9984addccee1343dae7c4c428050d49b121717cfe58",
+      "triggers": [
+        "production error handling or application resilience"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "globalization-standards",
+      "opt_in": "tfo-standards/04-development-architecture/globalization/globalization-standards.opt-in.md",
+      "opt_in_sha256": "95dc92ab73e7742e097afa1aed7ee6ed4923408175094fd4691580078de06c6c",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/04-development-architecture/globalization/globalization-standards.md",
+      "rule_sha256": "eeb14f4d705c734897966821cf81c208fe9eee62575e028bca6574add2aca3c4",
+      "triggers": [
+        "localization, internationalization, or locale-sensitive data"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "infrastructure-baseline",
+      "opt_in": "tfo-standards/03-infrastructure-architecture/infrastructure-baseline.opt-in.md",
+      "opt_in_sha256": "61660fd590a04d7b2d3ad1b01fdebdca10739c65527f663aa2353236c78514ba",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/03-infrastructure-architecture/infrastructure-baseline.md",
+      "rule_sha256": "aba93291b9b7bdb8f71629321bb26df9188ff1b36ddd1dca33fb48a7f51196c9",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "integration-patterns",
+      "opt_in": "tfo-standards/01-application-architecture/integration/integration-patterns.opt-in.md",
+      "opt_in_sha256": "90b0da70c670a1294dcd9da9dbe57d623d8c284418f5d6111e615b8a5994755a",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/integration/integration-patterns.md",
+      "rule_sha256": "d1a306123e34f99f19a4dec349fb337a3775ebe5ba627b2657a6c999d9ba884d",
+      "triggers": [
+        "integration between systems or external services"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "local-development",
+      "opt_in": "tfo-standards/03-infrastructure-architecture/local-dev/local-development.opt-in.md",
+      "opt_in_sha256": "7fe037ce12059e55fd953f6b75077e51d3684427c9f09f5a9ba74175581b5c8d",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/03-infrastructure-architecture/local-dev/local-development.md",
+      "rule_sha256": "e6cef3ddbf18778618e24728cdb99a5a67e31cb76757d9df5bf15193e85293ab",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "mcp-tools",
+      "opt_in": "tfo-standards/01-application-architecture/mcp-tools/mcp-tools.opt-in.md",
+      "opt_in_sha256": "351991087d6e4a35fa087aaedbae8f97f56706f87f2ff9d21df23d8820fdff16",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/mcp-tools/mcp-tools.md",
+      "rule_sha256": "a4b94c840d69da20aab1d934eecb11466fd50a20f66a4ac92147475f7e7e6e31",
+      "triggers": [
+        "agent tools, MCP servers, or external agent integrations"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "memory-management",
+      "opt_in": "tfo-standards/01-application-architecture/memory/memory-management.opt-in.md",
+      "opt_in_sha256": "dba33d7b6940af41d84db42e33af0834df1e739046cacdd015e0f284d979a394",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/memory/memory-management.md",
+      "rule_sha256": "801e2db05dc8472f4122d8eb360081ec2a77406bd2f18deacf56bd7d82673877",
+      "triggers": [
+        "agent memory, conversation state, or multi-agent systems"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "multi-tenancy-isolation",
+      "opt_in": "tfo-standards/01-application-architecture/multi-tenancy/multi-tenancy-isolation.opt-in.md",
+      "opt_in_sha256": "ad521acfd4bd90eb7d2b6d6290e3ee4ab162e2263c5873d2b1e14166eeb0a7af",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/multi-tenancy/multi-tenancy-isolation.md",
+      "rule_sha256": "718647d96de0405caf5af20d6faf9abd16a4f3ffe0f6ef2a33795943aa7acd71",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "nextgendi-standards",
+      "opt_in": "tfo-standards/01-application-architecture/common-tools/nextgendi-standards.opt-in.md",
+      "opt_in_sha256": "a08caf685d4481376cd2c21b20754c81c06893be0184fe11be39760a7e708ed0",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/common-tools/nextgendi-standards.md",
+      "rule_sha256": "66da658d3f39c680b5dfc53e64d84e90d8dd43cd9e843a0a7ae48f41d7c66a91",
+      "triggers": [
+        "email, mailbox, or document ingestion"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "nextgends-standards",
+      "opt_in": "tfo-standards/01-application-architecture/common-tools/nextgends-standards.opt-in.md",
+      "opt_in_sha256": "02612dc1602be290c858f8db23668f44decac76935becafce14bd375f7116529",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/common-tools/nextgends-standards.md",
+      "rule_sha256": "fa699c9ede05067213f43dd3bd5e7e761dcdaf86eb2a92fcc9c93d1463f58e5b",
+      "triggers": [
+        "document storage, upload, download, or retrieval"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "observability-baseline",
+      "opt_in": "tfo-standards/05-operations-architecture/observability/observability-baseline.opt-in.md",
+      "opt_in_sha256": "8809579c09ba479cba5797acd22a7dccf25d3873c7e12c7507c2888eb5a465cc",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/05-operations-architecture/observability/observability-baseline.md",
+      "rule_sha256": "6543a57b99b86db6ae9b5fa5fbff04e53de22ad688bc4d5b5656b454fc47a038",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "platform-cluster",
+      "opt_in": "tfo-standards/03-infrastructure-architecture/platform/platform-cluster.opt-in.md",
+      "opt_in_sha256": "09f35cce3ae06429dec81d68978b83c1ab51067afb5451d602ba33022c347e66",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/03-infrastructure-architecture/platform/cluster-architecture.md",
+      "rule_sha256": "23d749c32bc3ba09a7736ca84f7d85ddf4b0a4c5c6b9a4ac168c74dfed9e0e2e",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "postgresql-application-development-standards",
+      "opt_in": "tfo-standards/02-technical-architecture/database/postgresql-application-development-standards.opt-in.md",
+      "opt_in_sha256": "3d964e54de9ff129a68ebd46ebfb786b979e6edc8d2c0b253381346340b417d3",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/database/postgresql-application-development-standards.md",
+      "rule_sha256": "6912ab70ced8a5f8a1a216b2df39f2246287a71859ab1668b0ecc640b8458751",
+      "triggers": [
+        "application development against PostgreSQL"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "python-backend-stack",
+      "opt_in": "tfo-standards/02-technical-architecture/python-backend/python-backend-stack.opt-in.md",
+      "opt_in_sha256": "5a7a25a207bb1e5cd17c80f7f5744f274d1f780f2999a50bd125c897d6cf6f89",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/python-backend/python-backend-stack.md",
+      "rule_sha256": "d4074a4d013cd18d9ee42408a8af2884519d5647e390f56e09996eeca4fd4218",
+      "triggers": [
+        "Python confirmed as the backend language"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "quality-assurance",
+      "opt_in": "tfo-standards/05-operations-architecture/quality/quality-assurance.opt-in.md",
+      "opt_in_sha256": "b495b077af3b78ecfd7c0132ed751fda1bf168b79c8ddd19fd22442c284dd4bf",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/05-operations-architecture/quality/quality-assurance.md",
+      "rule_sha256": "05726ef959d5e61a004f51add75a2f05561330fd739fef759cc18f39f891b807",
+      "triggers": [
+        "test strategy, quality assurance, or acceptance testing"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "react-frontend-stack",
+      "opt_in": "tfo-standards/02-technical-architecture/react-frontend/react-frontend-stack.opt-in.md",
+      "opt_in_sha256": "efeb39e82be389ee1d6c9d1c98d7b4d57840149d28705295ed1db6e44d79a7a0",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/02-technical-architecture/react-frontend/react-frontend-stack.md",
+      "rule_sha256": "46dd95cb588cd78192f24087b2f9ac679f12c006c372b97446bb4f347bc1bb61",
+      "triggers": [
+        "React explicitly confirmed as the frontend framework"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "resiliency-baseline",
+      "opt_in": "tfo-standards/07-reliability-architecture/baseline/resiliency-baseline.opt-in.md",
+      "opt_in_sha256": "be83a39f1b2ba78e7eb571a183abef4fbebe854fb955c5eb8eaaaf556408d7e9",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/07-reliability-architecture/baseline/resiliency-baseline.md",
+      "rule_sha256": "312b5362908bb7b23c10cf1af4d9e5b0ab2de4a13d2896d68b922d1f6486ac5d",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "responsible-ai-governance",
+      "opt_in": "tfo-standards/01-application-architecture/governance/responsible-ai-governance.opt-in.md",
+      "opt_in_sha256": "3ce9d51f80714588e98bacb59f40d75a6bb8ad93bf54a6ef72ce28a9c6f87f13",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/01-application-architecture/governance/responsible-ai-governance.md",
+      "rule_sha256": "24133c161e64b2edbd46cc5a067a86eba59b20e0508dcdf82d5bda56e68bf890",
+      "triggers": [
+        "AI systems, responsible AI, or AI governance"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [
+        "security-baseline"
+      ],
+      "id": "security-auth",
+      "opt_in": "tfo-standards/06-security-architecture/auth/security-auth.opt-in.md",
+      "opt_in_sha256": "72a27b627ad775fb94dfe250b195cda917b82e49b642c9fc391cc917f8819c99",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/06-security-architecture/auth/security-auth.md",
+      "rule_sha256": "d1004e426843bb181518a0816c0ab77569060d3c4275ed2521c281bc0d4dce41",
+      "triggers": [
+        "authentication, authorization, or access control"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "security-baseline",
+      "opt_in": "tfo-standards/06-security-architecture/baseline/security-baseline.opt-in.md",
+      "opt_in_sha256": "b5afaf523cfefab57e429a28cf48ae649a82b92239e570d64ebd6010b199c840",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/06-security-architecture/baseline/security-baseline.md",
+      "rule_sha256": "3e1b15be440dab8be93a114715071f0dcd39b344379b550070600b7d8a89c4f1",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [],
+      "id": "security-code-scanning",
+      "opt_in": "tfo-standards/06-security-architecture/baseline/security-code-scanning.opt-in.md",
+      "opt_in_sha256": "f0b13ede68975de2ae5ebd706ae7b2cbf492ef08b8d484e6a9449f473c2aac90",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/06-security-architecture/baseline/security-code-scanning.md",
+      "rule_sha256": "6e6386b0c5b95d84211fa7343c4c90ff30d888bfc2cb64302adfc5fbc0fabd44",
+      "triggers": [
+        "source scanning, dependency vulnerabilities, or software supply chain"
+      ]
+    },
+    {
+      "activation": "source",
+      "dependencies": [
+        "security-baseline"
+      ],
+      "id": "security-encryption",
+      "opt_in": "tfo-standards/06-security-architecture/encryption/security-encryption.opt-in.md",
+      "opt_in_sha256": "f5e67fe034b87e9954d3bff11875c83bd47850eb7b633f122c51773be82a89ad",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/06-security-architecture/encryption/security-encryption.md",
+      "rule_sha256": "bf7148bd15db26cfa0a5887d7ca59f0c7a9be2b9ea4b039145b95034388e45b9",
+      "triggers": [
+        "encryption, data protection, or sensitive information"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "spec-folder-structure",
+      "opt_in": "tfo-standards/03-infrastructure-architecture/project-structure/spec-folder-structure.opt-in.md",
+      "opt_in_sha256": "ea61c7a4dac5244775b9aec581dc3f8431b6d55f902c7f7b9f430e92bfb152de",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/03-infrastructure-architecture/project-structure/spec-folder-structure.md",
+      "rule_sha256": "e6ed949a27503e3c68915014f20baf9993d1250d992c3997c9c24fa36fca48f3",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    },
+    {
+      "activation": "mandatory",
+      "dependencies": [],
+      "id": "test-harness",
+      "opt_in": "tfo-standards/05-operations-architecture/test-harness/test-harness.opt-in.md",
+      "opt_in_sha256": "ba17a197c89ed0690a381040595d378e0f47e91580d7a34f1a00b4fc0f30dd75",
+      "phases": [
+        "inception",
+        "plan"
+      ],
+      "rule": "tfo-standards/05-operations-architecture/test-harness/steering/master-test-harness.md",
+      "rule_sha256": "d728613e550855018744d598a65a6fda5da55a4510b741d53e0900970a878fba",
+      "triggers": [
+        "workspace-or-policy-mandatory"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "support_files": [
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/DEPLOYMENT-AND-CICD-GUIDE.md",
+      "sha256": "ef66b101a42dcc6a5861fd4078d3c0cf698565b37453ad077bce618f0466ecce"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/DEVELOPER-GUIDE.md",
+      "sha256": "b137b3e30db8ba30d185e07bcc466b3b438091630728b81dfa2cd4f35d7ad739"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/HOW-IT-WORKS.md",
+      "sha256": "baa5e04d7375b1656781934f0bbffc4dcc524f4e920c6cdb0d84a88c50a05bc0"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/MANDATORY-CODE-STRUCTURE.md",
+      "sha256": "8839d7b362350d228cb151d209832a95c18c2bdefbc2eea9bcf7f7028733caf7"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/pod-configs/pod-agent.md",
+      "sha256": "4fda9a89d34c78c3f1ae81b41bd58402666f748fb7637c673a833a138d49952f"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/pod-configs/pod-backend-api.md",
+      "sha256": "6f44be106a4566f86d7bdc2db2e478da32ee7432d2ff314b49b0ba6db33c1f06"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/pod-configs/pod-mcp.md",
+      "sha256": "d072203025d2453d41468eb2fda5e328ea75df42f6cf0cc4247de21710ac2a73"
+    },
+    {
+      "path": "tfo-standards/03-infrastructure-architecture/platform/pod-configs/pod-ui.md",
+      "sha256": "9140270db1ffced3fecf4615353fd36da294e776bd7296b5ab8ba1c1ee01f3c7"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/agent/agent-harness.md",
+      "sha256": "6bc9b86b680492277b6d8cb2164c4a43df3921ef6de42bc37919a89b5caf135e"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/cicd/cicd-harness.md",
+      "sha256": "7ef10bf1c077f18123c9289b6655a16f676d9a4bd097cf8dbaea7f2ed243f3b0"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/HARNESS-ARCHITECTURE.md",
+      "sha256": "03c2535dd36d95e42b71442b8e47f1ac0d55d37e49756d54c9926dfb7817a3f2"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/mcp/mcp-harness.md",
+      "sha256": "f2d2d5adfd1a6f0b8cfe2060b54e5fe210fc961bc69371ea8b2ef7fcb2fa9b50"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/memory/memory-harness.md",
+      "sha256": "97ee5d0f83280e095eb110483461853dd07908a4017c45df8f1481c8de1a1307"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/observability/observability-harness.md",
+      "sha256": "eea889cbc3506c530d137084cef15db8ef1f41ebff5cf23ea9ea825a34a78932"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/reports/reporting-harness.md",
+      "sha256": "d88ff0109567495abffbffc466433ea79001f962535f72893e2dcb685e1ebf73"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/shared/common-testing-rules.md",
+      "sha256": "14763337d3940eddf28b6686eac87bd7830fa5fca88b66297a7e424ced04a398"
+    },
+    {
+      "path": "tfo-standards/05-operations-architecture/test-harness/validation/validation-harness.md",
+      "sha256": "002633c6404b1dea5f51011c1d1d5527092c5e75ce21543f059a959d5ed240a8"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+schema_version: "1.0"
+
+preset:
+  id: "aidlc"
+  name: "AIDLC specification sections"
+  version: "0.1.0"
+  description: "Adds context and clarification sections to the native specification template"
+
+requires:
+  speckit_version: ">=1.3.1"
+
+provides:
+  templates:
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-addendum.md"
+      strategy: "append"
+      description: "Context and clarification sections for the AIDLC specification"
