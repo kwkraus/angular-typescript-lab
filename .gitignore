@@ -3,3 +3,4 @@
 /.angular/
 /coverage/
 *.log
+.env*

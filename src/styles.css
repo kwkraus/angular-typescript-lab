@@ -45,6 +45,54 @@ main {
   margin-bottom: 2rem;
 }
 
+.dashboard-intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-intro > .intro {
+  flex: 1 1 46rem;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.difficulty-filter {
+  flex: 0 1 12rem;
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
+
+.difficulty-filter label {
+  display: block;
+  font-weight: 700;
+}
+
+.difficulty-filter select {
+  width: 100%;
+  font: inherit;
+  padding: 0.5rem;
+  border: 1px solid var(--cp-accent);
+  border-radius: 0.625rem;
+  background: var(--cp-surface);
+  color: var(--cp-text);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 h1,
 h2 {
   line-height: 1.15;
@@ -114,7 +162,7 @@ button[aria-pressed="true"] {
   color: var(--cp-accent-fg);
 }
 
-:is(a, button):focus-visible {
+:is(a, button, select):focus-visible {
   outline: 2px solid var(--cp-accent);
   outline-offset: 3px;
 }

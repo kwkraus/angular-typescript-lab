@@ -1,11 +1,26 @@
-<section class="intro">
-  <p class="eyebrow">Hands-on learning lab</p>
-  <h1>Learn Angular by tracing a small app</h1>
-  <p>Open a lesson, follow the code, and try the exercise. Your progress stays in this tab until you refresh.</p>
-</section>
+<div class="dashboard-intro">
+  <section class="intro">
+    <p class="eyebrow">Hands-on learning lab</p>
+    <h1>Learn Angular by tracing a small app</h1>
+    <p>Open a lesson, follow the code, and try the exercise. Your progress stays in this tab until you refresh.</p>
+  </section>
+
+  <div class="difficulty-filter">
+    <label for="difficulty">Difficulty</label>
+    <select id="difficulty" #difficulty [value]="selectedDifficulty()" (change)="changeDifficulty(difficulty.value)">
+      @for (option of difficulties; track option) {
+        <option [value]="option">{{ option }}</option>
+      }
+    </select>
+  </div>
+</div>
+
+<p class="visually-hidden" role="status" aria-live="polite" aria-atomic="true">
+  {{ visibleLessons().length }} {{ visibleLessons().length === 1 ? 'lesson' : 'lessons' }} shown. Difficulty: {{ selectedDifficulty() }}.
+</p>
 
 <ul class="lesson-grid" aria-label="Lessons">
-  @for (lesson of store.lessons; track lesson.id) {
+  @for (lesson of visibleLessons(); track lesson.id) {
     <li>
       <!-- Square brackets pass values down; parentheses listen for events up. -->
       <lab-lesson-card
@@ -16,3 +31,7 @@
     </li>
   }
 </ul>
+
+@if (visibleLessons().length === 0) {
+  <p>No lessons match this difficulty.</p>
+}
