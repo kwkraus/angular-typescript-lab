@@ -35,4 +35,11 @@ export const LESSONS: readonly Lesson[] = [
     source: 'src/app/lessons/lesson-store.ts',
     exercise: 'Mark a lesson complete here, then return to the list. Refresh to see what in-memory state means.',
   },
+  {
+    id: 'rxjs',
+    title: 'RxJS: debounced lesson search',
+    summary: 'Turn search input into an observable stream, wait for a typing pause, and skip repeated queries.',
+    source: 'src/app/lessons/rxjs-search.ts',
+    exercise: 'Type "router" into the demo and pause for 300 ms. Try an unmatched word, then clear the field. Change the debounce duration in the source and compare the feel.',
+  },
 ];

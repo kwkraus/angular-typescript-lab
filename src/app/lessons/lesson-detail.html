@@ -10,6 +10,9 @@
     <p><code>{{ current.source }}</code></p>
     <h2>Try it</h2>
     <p>{{ current.exercise }}</p>
+    @if (current.id === 'rxjs') {
+      <lab-rxjs-search />
+    }
     <button
       type="button"
       [attr.aria-label]="'Complete: ' + current.title"

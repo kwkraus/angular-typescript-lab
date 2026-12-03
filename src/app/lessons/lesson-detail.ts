@@ -1,10 +1,11 @@
 import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { LessonStore } from './lesson-store';
+import { RxjsSearch } from './rxjs-search';
 
 @Component({
   selector: 'lab-lesson-detail',
-  imports: [RouterLink],
+  imports: [RouterLink, RxjsSearch],
   templateUrl: './lesson-detail.html',
 })
 export class LessonDetail {
