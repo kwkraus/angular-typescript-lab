@@ -13,7 +13,7 @@ npm ci
 npm start
 ```
 
-Open [localhost:4200](http://localhost:4200). Run `npm test` for routing and progress tests, or `npm run build` for a production build and template type checking.
+Open [localhost:4200](http://localhost:4200). Run `npm test` for routing, progress, and RxJS search tests, or `npm run build` for a production build and template type checking.
 
 ## Read the code in this order
 
@@ -24,6 +24,7 @@ Open [localhost:4200](http://localhost:4200). Run `npm test` for routing and pro
 | [`lesson.ts`](src/app/lessons/lesson.ts), [`lesson-list.html`](src/app/lessons/lesson-list.html), [`lesson-card.ts`](src/app/lessons/lesson-card.ts), [`lesson-card.html`](src/app/lessons/lesson-card.html) | A TypeScript interface, `@for`, typed inputs and outputs, and bindings between parent and child. |
 | [`lesson-detail.ts`](src/app/lessons/lesson-detail.ts), [`lesson-detail.html`](src/app/lessons/lesson-detail.html) | A route parameter feeds a signal input; `@if` handles the optional lookup result. |
 | [`lesson-store.ts`](src/app/lessons/lesson-store.ts) | Dependency injection, an in-memory signal, and a derived count using `computed`. |
+| [`rxjs-search.ts`](src/app/lessons/rxjs-search.ts), [`rxjs-search.html`](src/app/lessons/rxjs-search.html) | A `Subject`, `map`, `debounceTime`, `distinctUntilChanged`, and `toSignal` connect search input to live results. |
 
 ### Follow one visit and one click
 
@@ -36,8 +37,14 @@ Open [localhost:4200](http://localhost:4200). Run `npm test` for routing and pro
 
 In [`lesson-list.html`](src/app/lessons/lesson-list.html), temporarily replace the `[completed]` value with `'yes'` (use `[completed]="'yes'"`). Run `npm run build`: Angular's `strictTemplates` checks the binding against the child's `input.required<boolean>()`, so the string should fail the build. Undo the change afterward. The `Lesson` interface and `output<Lesson>()` similarly let the editor and compiler check what a card sends to its parent. Those types are compile-time checks, not runtime validation of outside data.
 
+### Try the RxJS lesson
+
+Open **RxJS: debounced lesson search** at `/lessons/rxjs`. Its embedded demo searches lesson titles and summaries after a 300 ms typing pause. Queries are trimmed and lowercased before consecutive duplicates are skipped. Try `router`, an unmatched word, then an empty search to restore all five lessons.
+
+The demo filters local data, not an API. `toSignal` subscribes once, supplies the full catalog before the first search, and automatically unsubscribes when the demo is destroyed. Existing completion tracking remains signal-based.
+
 ## Extend it next
 
-- Add a fifth entry to the lesson catalog and trace how it appears in the list and gets its own URL without a new route. Update the test expectations for the new total.
+- Add another entry to the lesson catalog and trace how it appears in the list and gets its own URL without a new route. Update the test expectations for the new total.
 - When ready for a Node.js API, start with `GET /api/lessons`. Register `provideHttpClient()` in `app.config.ts`, use an Angular service to fetch the catalog, and show separate loading, error, and empty states. Validate incoming JSON: `HttpClient.get<Lesson[]>()` does not validate the response at runtime.
 - Give the API base URL a typed injection token. Compare an Angular CLI build configuration with runtime configuration loaded at startup, and try a local dev-server proxy for `/api`. Browser configuration is public; keep secrets on the server.

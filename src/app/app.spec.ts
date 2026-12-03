@@ -22,7 +22,7 @@ describe('Angular TypeScript Lab', () => {
     const startupButton = 'button[aria-label="Complete: From HTML to Angular"]';
     page.querySelector<HTMLButtonElement>(startupButton)?.click();
     await fixture.whenStable();
-    expect(page.querySelector('[role="status"]')?.textContent).toContain('1 of 4 complete');
+    expect(page.querySelector('[role="status"]')?.textContent).toContain('1 of 5 complete');
 
     await router.navigateByUrl('/lessons/startup');
     await fixture.whenStable();
@@ -33,7 +33,7 @@ describe('Angular TypeScript Lab', () => {
     await router.navigateByUrl('/lessons');
     await fixture.whenStable();
     expect(page.querySelector(startupButton)?.getAttribute('aria-pressed')).toBe('false');
-    expect(page.querySelector('[role="status"]')?.textContent).toContain('0 of 4 complete');
+    expect(page.querySelector('[role="status"]')?.textContent).toContain('0 of 5 complete');
   });
 
   it('updates when a route parameter changes and distinguishes missing lessons from unknown pages', async () => {
@@ -44,6 +44,7 @@ describe('Angular TypeScript Lab', () => {
 
     for (const [url, heading] of [
       ['/lessons/startup', 'From HTML to Angular'],
+      ['/lessons/rxjs', 'RxJS: debounced lesson search'],
       ['/lessons/routing', 'URLs and the router'],
       ['/lessons/missing', 'Lesson not found'],
       ['/missing', 'Page not found'],
@@ -51,6 +52,7 @@ describe('Angular TypeScript Lab', () => {
       await router.navigateByUrl(url);
       await fixture.whenStable();
       expect(page.querySelector('h1')?.textContent).toContain(heading);
+      expect(page.querySelector('lab-rxjs-search') !== null).toBe(url === '/lessons/rxjs');
     }
   });
 });

@@ -1,0 +1,30 @@
+<section aria-labelledby="rxjs-demo-heading">
+  <h2 id="rxjs-demo-heading">Live example: search lessons</h2>
+  <label for="lesson-search">Search lesson titles and summaries</label>
+  <input
+    #searchInput
+    id="lesson-search"
+    type="search"
+    aria-describedby="search-help"
+    (input)="search(searchInput.value)"
+  >
+  <p id="search-help">Results update after you stop typing for 300 ms. Clear the field to show every lesson.</p>
+  <p role="status">{{ results().length }} lessons found</p>
+  <ul aria-label="Search results">
+    @for (result of results(); track result.id) {
+      <li><a [routerLink]="['/lessons', result.id]">{{ result.title }}</a></li>
+    } @empty {
+      <li>No lessons match. Try another search.</li>
+    }
+  </ul>
+
+  <h2>Follow the stream</h2>
+  <ol>
+    <li><code>Subject&lt;string&gt;</code> receives each input value through <code>next()</code>.</li>
+    <li><code>map</code> trims whitespace and lowercases the query.</li>
+    <li><code>debounceTime(300)</code> waits for a 300 ms pause before emitting the latest query.</li>
+    <li><code>distinctUntilChanged()</code> skips consecutive identical normalized queries.</li>
+    <li>A second <code>map</code> filters the in-memory catalog; no API request is made.</li>
+    <li><code>toSignal</code> makes results readable in the template and unsubscribes when the demo is destroyed.</li>
+  </ol>
+</section>
